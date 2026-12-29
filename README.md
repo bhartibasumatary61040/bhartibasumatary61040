@@ -3,17 +3,17 @@
 
 <img align="right" alt="developer_coding_photo" width="320" src="https://github.com/user-attachments/assets/d5e691b2-29b0-4e41-a4ab-7f6d7bc2b5a1" />
 
-🔧 I work on Web and API Automation Testing using Selenium WebDriver, Playwright, REST Assured, and Karate Framework.
+🔧 **QA Automation Engineer** with 5+ years of experience in Web and API Automation Testing using Selenium WebDriver, Playwright, REST Assured, and Karate Framework.
 
-⚙️ Experienced in designing automation frameworks, including POM, Data-Driven, and Hybrid Frameworks.
+⚙️ Experienced in designing and developing scalable automation frameworks, including Page Object Model (POM), Data-Driven, Hybrid, and API Automation Frameworks.
 
-🌐 Strong understanding of API testing, authentication, backend validation, JSON response validation, and database testing.
+🌐 Strong expertise in **API Automation using Karate Framework**, including feature files, request and response validation, authentication, reusable features, positive and negative scenarios, and data-driven testing.
 
-💻 Hands-on experience with Java, JavaScript, Maven, Git, and CI/CD testing workflows.
+💻 Hands-on experience with Java, JavaScript, Maven, Git, GitLab, Jenkins, and CI/CD integration.
 
-🏦 Domain experience in Banking, Telecom, EdTech, E-commerce, and API integration testing.
+🏦 Domain experience in Banking, Telecom, EdTech, E-commerce, and API Integration Testing.
 
-🎯 Goal: To build reliable, scalable automation frameworks and strengthen my expertise in API automation, backend testing, and quality engineering.
+🎯 **Goal:** To build reliable and scalable automation frameworks, enhance API automation coverage, and continuously improve software quality through effective automation strategies.
 
 
 ![snake gif](https://github.com/bhartibasumatary61040/bhartibasumatary61040/blob/output/github-contribution-grid-snake.svg)
